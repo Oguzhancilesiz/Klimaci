@@ -361,3 +361,10 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# User uploads
+Klimaci.WebUI/wwwroot/uploads/**
+!Klimaci.WebUI/wwwroot/uploads/**/
+!Klimaci.WebUI/wwwroot/uploads/**/.gitkeep
+!Klimaci.WebUI/wwwroot/uploads/default.jpg
+!Klimaci.WebUI/wwwroot/uploads/user-default.jpg
